@@ -1,0 +1,5 @@
+empty
+hazardous
+non-recyclable
+organic
+recyclable
