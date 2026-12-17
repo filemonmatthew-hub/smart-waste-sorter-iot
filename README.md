@@ -320,6 +320,12 @@ The Arduino reports status messages such as `READY`, `OPENING`, `OPEN`, `CLOSED`
 - `model_4_kelas/` contains a separate four-class ONNX inference script and model export utility. It expects its ONNX model and required Python packages to be prepared separately; it is not the main TensorFlow Lite laptop workflow described above.
 - `versi_lama_Uno/` contains an older Arduino Uno implementation. Refer to the README inside that folder for its own wiring and setup instructions.
 
+### Legacy Version – Arduino Uno
+
+The `versi_lama_Uno/` folder contains an earlier development version of the Smart Waste Sorter using Arduino Uno. This version was developed as an initial prototype before the system was upgraded to Arduino Mega 2560.
+
+It is kept in the repository for documentation and development history. The main and recommended implementation is the Arduino Mega version located in the `arduino/` folder.
+
 ## Project Status
 
 This repository contains the project source code, model-training workflow, embedded firmware, and optional dashboard. Hardware behavior depends on the assembled components, trained model, wiring, and local configuration. Test the system in stages before operating it unattended.
